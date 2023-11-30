@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/172975/kaz/14.10.2022
   rus: https://zan.gov.kz/client/#!/doc/172975/rus/14.10.2022
+repealed_on: 2023-12-17
+repealed_by:
+  code: '189297'
+  key: G23PJ00036M
+  requisite: Решение Майского районного маслихата Павлодарской области от 30 ноября 2023 года № 3/6
+  title:
+    rus: О признании утратившими силу некоторых решений Майского районного маслихата
+    kaz: Май аудандық мәслихатының кейбір шешімдерінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/189297/rus
