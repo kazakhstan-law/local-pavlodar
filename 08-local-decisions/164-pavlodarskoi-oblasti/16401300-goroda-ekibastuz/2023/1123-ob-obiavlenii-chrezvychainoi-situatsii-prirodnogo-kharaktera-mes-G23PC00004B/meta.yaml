@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/188788/kaz/23.11.2023
   rus: https://zan.gov.kz/client/#!/doc/188788/rus/23.11.2023
+repealed_on: 2024-06-16
+repealed_by:
+  code: '197233'
+  key: G24PC00007B
+  requisite: Решение акима города Экибастуза Павлодарской области от 31 мая 2024 года № 7
+  title:
+    rus: Об отмене некоторых решений акима города Экибастуза
+    kaz: Екібастұз қаласы әкімінің кейбір шешімдерінің күшін жою туралы
+  link: https://zan.gov.kz/client/#!/doc/197233/rus
