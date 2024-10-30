@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/184052/kaz/18.07.2023
   rus: https://zan.gov.kz/client/#!/doc/184052/rus/18.07.2023
+repealed_on: 2024-11-16
+repealed_by:
+  code: '202119'
+  key: G24PM00001B
+  requisite: Решение акима Щербактинского района Павлодарской области от 30 октября 2024 года № 1
+  title:
+    rus: О признании утратившим силу некоторых решений акима Щербактинского района
+    kaz: Шарбақты ауданы әкімінің кейбір шешімдерінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/202119/rus
