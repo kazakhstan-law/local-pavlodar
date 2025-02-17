@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/188805/kaz/23.11.2023
   rus: https://zan.gov.kz/client/#!/doc/188805/rus/23.11.2023
+repealed_on: 2025-03-03
+repealed_by:
+  code: '207157'
+  key: G25PB00004B
+  requisite: Решение акима города Аксу Павлодарской области от 17 февраля 2025 года № 4
+  title:
+    rus: О признании утратившим силу некоторых решений акима города Аксу
+    kaz: Ақсу қаласы әкімінің кейбір шешімдерінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/207157/rus
